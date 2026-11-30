@@ -138,6 +138,18 @@ nav:
         - 第八章 物联网安全: CS/system/iot/chap8.md
         - 复习课划重点: CS/system/iot/review.md
         - PPT 思考题与计算题精讲: CS/system/iot/exercises.md
+      - 计算机网络:
+        - 课程目录与考核要求: CS/system/computer-networks/index.md
+        - 第1节 网络概貌、分类与接入体系: CS/system/computer-networks/2026-09-14-1966464.md
+        - 第2节 传输介质、网络核心与交换方式: CS/system/computer-networks/2026-09-21-1970651.md
+        - 第3节 协议分层、参考模型与网络性能: CS/system/computer-networks/2026-09-28-1973950.md
+        - 第4节 物理层、信道容量与数据编码: CS/system/computer-networks/2026-10-12-1978286.md
+        - 第5节 传输网络、多路复用与链路层引入: CS/system/computer-networks/2026-10-19-1982327.md
+        - 第6节 成帧、差错控制与校验算法: CS/system/computer-networks/2026-10-26-1985423.md
+        - 第7节 滑动窗口、PPP与协议状态: CS/system/computer-networks/2026-11-02-1989004.md
+        - 第8节 介质访问、以太网与交换转发: CS/system/computer-networks/2026-11-09-1992528.md
+        - 第9节 生成树、网络层与IPv4寻址: CS/system/computer-networks/2026-11-16-1996101.md
+        - 第10节 地址配置、NAT与路由算法: CS/system/computer-networks/2026-11-23-1999342.md
     - 算法相关:
       - LeetCode:
         - 两数之和: CS/algorithm/leetcode/two-sum.md
