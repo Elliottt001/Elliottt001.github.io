@@ -67,6 +67,22 @@ nav:
       - 项目组织: CS/develop/project.md
       - Git规范: CS/develop/git.md
       - 编程风格: CS/develop/programming.md
+      - 软件测试与质量保证:
+        - 课程目录与开卷速查: CS/develop/software-testing/index.md
+        - 第1章 课程安排与作业: CS/develop/software-testing/chap01.md
+        - 第2章 质量保证基础与测试分类: CS/develop/software-testing/chap02.md
+        - 第3章 软件开发过程与测试流程: CS/develop/software-testing/chap03.md
+        - 第4章 测试计划与团队组织: CS/develop/software-testing/chap04.md
+        - 第5章 面向测试的需求分析与企业级环境: CS/develop/software-testing/chap05.md
+        - 第6章 测试设计与黑盒测试方法: CS/develop/software-testing/chap06.md
+        - 第7章 测试执行与缺陷管理: CS/develop/software-testing/chap07.md
+        - 第8章 质量评估与软件度量: CS/develop/software-testing/chap08.md
+        - 第9章 测试自动化: CS/develop/software-testing/chap09.md
+        - 第10章 性能测试: CS/develop/software-testing/chap10.md
+        - 第11章 安全测试与安全审计: CS/develop/software-testing/chap11.md
+        - 第12章 非确定性系统与AI模型测试: CS/develop/software-testing/chap12.md
+        - 第13章 单元测试: CS/develop/software-testing/chap13.md
+        - 第14章 白盒测试与覆盖率: CS/develop/software-testing/chap14.md
     - 前端开发:
       - 学习笔记:
         - 内容速查: CS/frontend/note/index.md

@@ -100,6 +100,7 @@ cover_icon: material/code-tags
     工程规范与零散知识点。
 
     - [项目组织](develop/project.md) · [Git 规范](develop/git.md) · [编程风格](develop/programming.md)
+    - [软件测试与质量保证](develop/software-testing/index.md) · PPT 章节笔记与开卷速查
     - [正则表达式](misc/regex.md) · [网络相关](misc/network.md) · [快捷键](misc/shortcuts.md) · [硬件](misc/hardware.md) · [想了解的东西](misc/things-i-wanna-know.md)
 
 </div>
