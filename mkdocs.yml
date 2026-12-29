@@ -136,6 +136,20 @@ nav:
         - 第五章 CPU调度: CS/system/os/ch5.md
         - 第六章 进程同步: CS/system/os/ch6.md
         - 第七章 死锁: CS/system/os/ch7.md
+        - 第八章 主存管理: CS/system/os/ch8.md
+        - 第九章 虚拟内存: CS/system/os/ch9.md
+        - 第十章 文件系统接口: CS/system/os/ch10.md
+        - 第十一章 文件系统实现: CS/system/os/ch11.md
+        - 第十二章 大容量存储: CS/system/os/ch12.md
+        - 第十三章 I/O系统: CS/system/os/ch13.md
+        - Linux专题课件:
+          - L1 Linux概述: CS/system/os/linux1.md
+          - L2 Linux内核: CS/system/os/linux2.md
+          - L3 Linux内核模块: CS/system/os/linux3.md
+          - L4 Linux系统调用: CS/system/os/linux4.md
+          - L5 Linux进程管理: CS/system/os/linux5.md
+          - L6 Linux内存管理: CS/system/os/linux6.md
+          - Linux文件系统: CS/system/os/linux-filesystem.md
       - 物联网技术基础与应用开发:
         - 课程目录: CS/system/iot/index.md
         - 第一章 物联网概述: CS/system/iot/chap1.md
