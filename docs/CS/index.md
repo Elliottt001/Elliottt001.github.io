@@ -53,7 +53,7 @@ cover_icon: material/code-tags
     - [计算机组成原理](system/priciples/index.md) — 系统概述、汇编指令、数的表示
     - [操作系统](system/os/index.md) — 第1—13章与Linux专题、PPT原图、课堂讲解和计算例题
     - [物联网技术基础与应用开发](system/iot/index.md) — 硬件、操作系统、边缘智能、通信协议、云平台与安全
-    - [计算机网络](system/computer-networks/index.md) — 逐节考试型笔记、协议机制、计算方法与考核出处
+    - [计算机网络](system/computer-networks/index.md) — 按课件章节整理的考试笔记、协议机制、计算方法与考核出处
 
 - <span class="ns-card-title">:material-database: 数据科学</span>
 
